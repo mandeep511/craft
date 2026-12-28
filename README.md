@@ -48,6 +48,7 @@ A good agent might suggest **local rendering** to keep ink under your pen, **eph
 | Explore expert techniques | “What would a specialist notice about this scene? Give me 10–20 techniques across disciplines, from basic to advanced. Plan only.” |
 | Rewrite a vague prompt | “Turn ‘make search smarter’ into a technical prompt another agent can implement. Return only the prompt.” |
 | Review design decisions | “Which choices did you make that I left open? Show me the alternatives and tradeoffs.” |
+| Catch weak details | “Find the part that feels like a shortcut. Show me when it breaks the experience, fix it and check related cases.” |
 
 ## How it works
 
@@ -62,8 +63,16 @@ Craft asks a question that changes the scope of discovery without expanding the 
 
 Use it as a **prompt enhancer** when you want a brief, or let the agent take the same process through implementation. For a narrow edit, just ask for the edit.
 
-Craft uses the tools and permissions your agent already has. Web research, screenshots and runtime tests depend on that environment. The agent should say what it couldn’t verify.
+## What happens when a small detail is wrong?
+
+Imagine the screen says **waitlisted** while the printed slip says **confirmed**. Both can look polished. Someone still makes a wasted trip.
+
+Craft asks each contributor to check neighboring work and flag a mismatch as soon as they notice it. The lead assigns a fix, then verifies the same booking on screen and on paper. A solo agent follows the same loop. If the host has no live messaging, the finding goes first in the next handoff.
+
+Some details call for restraint. A sound that makes one interaction satisfying may become exhausting after twenty repetitions. Craft asks the agent to test both moments and consider removing a layer before adding another.
+
+Craft uses the tools and permissions your agent already has. Web research, screenshots, runtime tests and agent messaging depend on that environment. The agent should say what it couldn’t verify.
 
 ---
 
-[Skill instructions](skills/craft/SKILL.md) · [Discovery](skills/craft/references/discovery.md) · [Design judgment](skills/craft/references/judgment.md) · [Field checks](skills/craft/references/field-checks.md) · [Report an issue](https://github.com/mandeep511/craft/issues)
+[Skill instructions](skills/craft/SKILL.md) · [Discovery](skills/craft/references/discovery.md) · [Design judgment](skills/craft/references/judgment.md) · [Detail review](skills/craft/references/detail-review.md) · [Field checks](skills/craft/references/field-checks.md) · [Report an issue](https://github.com/mandeep511/craft/issues)

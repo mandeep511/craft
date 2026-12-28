@@ -30,3 +30,13 @@ Compare existing capabilities, a proven tool or asset, and custom work where it 
 ## Prioritize
 
 Sort candidates by dependencies, perceptible benefit, cost and risk. Separate essential repairs, defining improvements and conditional refinements. A cheap test that distinguishes two causes comes first. A frontier method can be essential. Do not implement every idea or let low-cost polish crowd out a difficult core problem.
+
+## Derive the disciplines from the assignment
+
+These examples illustrate the level of coverage. Build a different map when the work calls for it.
+
+- **A game:** consider the objective, meaningful choices, skill progression, input and movement, failure and retry, state consistency, world behavior, subject construction, light and materials, animation, camera, sound, accessibility and frame pacing. Ask what the environment does without input. At one decisive action, trace anticipation, contact, consequence and recovery. If shared play matters, add authority, latency, fairness, social cues and reconnection. Choose the relevant directions before naming effects.
+- **A decision report:** combine source provenance, analytical validity, uncertainty, editorial hierarchy, visual comparison and the reader’s next action. Inspect a denominator, a label, an exception and a claim that could outlive its caveat when forwarded.
+- **A service with a human handoff:** follow a promise through interface wording, business rules, persistence, delivery, staff workflow and recovery. An accurate database and a beautifully written notification can disagree. Test a cancellation or retry across both.
+
+For an unfamiliar field, identify what a maker, an operator and a critical recipient each know that the others might miss. Find the role that owns the transition between their contributions. Keep significant choices grounded in the actual task.
