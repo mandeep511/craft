@@ -1,70 +1,69 @@
-# Craft
+# Craft · Expert techniques for AI coding agents
 
-An agent skill for the part of a brief you left open.
+**Describe the result you want, even if you don’t know the technical terms.** Craft turns a vague prompt into an expert plan, helps your agent build it, then checks the parts you shouldn’t have to point out yourself.
 
-Ask for the experience you want. Craft helps the agent find the professional techniques behind it, choose a direction that fits, and show you the decisions worth reviewing.
+[Install](#install) · [Try a prompt](#try-a-prompt) · [How it works](#how-it-works) · [Read the skill](skills/craft/SKILL.md)
 
-## Try it
-
-> Make my library kiosk effortless for first-time visitors. @craft
-
-A useful response might focus on the moment someone scans a second book. Give each scan immediate feedback, keep the running list visible, and allow a mistaken scan to be undone. Test whether a first-time visitor can borrow two books without asking for help.
-
-The decision worth surfacing is whether to ask for confirmation after every scan. A reversible action keeps the line moving. A costly or irreversible action would call for a different choice.
+![One whiteboard request becomes three design decisions. Draw immediately, show where a collaborator is pointing, and recover strokes after a disconnect.](assets/whiteboard.svg)
 
 ## Install
 
-Clone the repository and copy **only** the [skills/craft](skills/craft) directory into one of the locations below. Keep both reference files beside the skill in their original subdirectory. Choose one location to avoid duplicate definitions.
+Run this in your project. The [Skills CLI](https://github.com/vercel-labs/skills) supports **Claude Code, Codex, OpenCode, Cursor** and other agents.
 
-| Scope | Destination |
+```sh
+npx skills add mandeep511/craft
+```
+
+Requires Node.js 22.20+ for the installer. Add `-g` to install across projects. Craft itself is plain Markdown.
+
+**Invoke it** with `@craft` in OpenCode, `$craft` in Codex, or `/craft` in Claude Code. You can also ask your agent to “use the Craft skill.”
+
+<details>
+<summary>Choose specific agents or install manually</summary>
+
+To target several agents in one command, keep only the names you use.
+
+```sh
+npx skills add mandeep511/craft --skill craft -a claude-code codex opencode cursor
+```
+
+Without Node.js, copy the entire [skills/craft](skills/craft) folder, including its references, into one supported location. For example, use `.agents/skills/craft/` in a Codex or OpenCode project, or `.claude/skills/craft/` in a Claude Code project. Open a fresh session if the skill picker is stale.
+
+[OpenCode](https://opencode.ai/docs/skills/) · [Codex](https://learn.chatgpt.com/docs/build-skills) · [Claude Code](https://code.claude.com/docs/en/skills)
+
+</details>
+
+## Try a prompt
+
+> Use Craft. Make our shared whiteboard feel like sketching around a table with friends. The Wi-Fi sometimes drops.
+
+A good agent might suggest **local rendering** to keep ink under your pen, **ephemeral presence** for pointing, and **durable stroke IDs** to recover edits. The important design decision is what to forget. Nobody wants yesterday’s pointing gesture replayed across a drawing.
+
+**How would you know it worked?** Disconnect halfway through a line. Keep drawing while a friend undoes a stroke. Reconnect. Both boards should agree, the line should appear once, and the old pointer should be gone.
+
+| What you need | What to ask |
 | --- | --- |
-| OpenCode, all projects | `~/.config/opencode/skills/craft/` |
-| OpenCode, one project | `.opencode/skills/craft/` |
-| OpenCode and Codex, all projects | `~/.agents/skills/craft/` |
-| OpenCode and Codex, one project | `.agents/skills/craft/` |
+| Build from scratch | “Build a photo viewer that feels instant, even with huge images.” |
+| Improve an existing project | “Our editor feels clumsy. Watch what happens between making an adjustment and comparing it with the original. Fix it.” |
+| Explore expert techniques | “What would a specialist notice about this scene? Give me 10–20 techniques across disciplines, from basic to advanced. Plan only.” |
+| Rewrite a vague prompt | “Turn ‘make search smarter’ into a technical prompt another agent can implement. Return only the prompt.” |
+| Review design decisions | “Which choices did you make that I left open? Show me the alternatives and tradeoffs.” |
 
-### OpenCode on macOS or Linux
+## How it works
 
-~~~sh
-git clone https://github.com/mandeep511/craft.git
-mkdir -p ~/.config/opencode/skills
-test ! -e ~/.config/opencode/skills/craft && cp -R craft/skills/craft ~/.config/opencode/skills/
-~~~
+Craft asks a question that changes the scope of discovery without expanding the assignment.
 
-### OpenCode on Windows
+> **If the most obvious part were perfect, what would still feel wrong?**
 
-~~~powershell
-git clone https://github.com/mandeep511/craft.git
-$dest = Join-Path $HOME '.config/opencode/skills'
-New-Item -ItemType Directory -Force -Path $dest | Out-Null
-if (Test-Path "$dest/craft") { throw 'Review your existing Craft installation first.' }
-Copy-Item -Recurse -LiteralPath ./craft/skills/craft -Destination $dest
-~~~
+1. **Discover the vocabulary.** Identify the disciplines involved, research professional methods and connect them to specific weaknesses.
+2. **Choose with taste.** Compare alternatives, preserve what gives the work character and decide where another detail would get in the way.
+3. **Test the experience.** Exercise the real controls, inspect what someone sees or hears, and check how the pieces behave together.
+4. **Iterate before handing off.** Find the next weak spot, fix it and repeat the same check. Explain important choices the prompt left open.
 
-In OpenCode, type `@craft` in a fresh prompt and select the skill. In Codex, use `$craft` if you installed in the shared location. Automatic selection depends on the host. See [OpenCode skills](https://opencode.ai/docs/skills/) and [Codex skills](https://learn.chatgpt.com/docs/build-skills).
+Use it as a **prompt enhancer** when you want a brief, or let the agent take the same process through implementation. For a narrow edit, just ask for the edit.
 
-To update a copied installation, pull the repository, review the changes and replace your installed copy. Keep local edits separate.
+Craft uses the tools and permissions your agent already has. Web research, screenshots and runtime tests depend on that environment. The agent should say what it couldn’t verify.
 
-## What the agent does
+---
 
-1. **Find the moment that matters.** Inspect the existing work or define a representative first experience. Preserve the parts that already work.
-2. **Discover methods.** Identify the vocabulary, cues and techniques a practitioner would use. Research consequential uncertainties with primary sources when tools and access permit.
-3. **Exercise taste.** Compare genuinely different approaches. Choose the right emphasis, level of detail and character for the audience. A loud brief can deserve a loud result.
-4. **Build and check.** Name the chosen methods briefly before significant edits. Compare the result with the starting point and test a case that could regress.
-5. **Return the decisions.** Explain significant choices the brief left open, alternatives and tradeoffs. Copy-only and exact-format requests stay clean.
-
-The skill consists of Markdown. It adds no dependencies, services, network access or permissions. Your agent supplies its own tools.
-
-## More prompts
-
-- **Upgrade** — “Our import process overwrites manual corrections. Improve it without adding infrastructure. @craft”
-- **Plan only** — “How would a specialist make a small community archive usable in thirty years? Give me a roadmap from basic to advanced. @craft”
-- **Prompt only** — “Turn ‘make our ticket site feel like our venue’ into a technical brief. Keep our colors and return only the prompt. @craft”
-
-## Maintain the skill
-
-The [core](skills/craft/SKILL.md) contains the everyday workflow. [Discovery](skills/craft/references/discovery.md) and [judgment](skills/craft/references/judgment.md) are loaded when relevant.
-
-For changes, compare the same request with and without the revision. Include a task outside the motivating domain, a near miss that needs no extra process, and a strict output format. Look for better decisions in the result. Keep examples out of the runtime when a general principle will do.
-
-Report a problem with a minimal, non-sensitive prompt, the host and version, the expected outcome and what happened. Never include credentials or private project data.
+[Skill instructions](skills/craft/SKILL.md) · [Discovery](skills/craft/references/discovery.md) · [Design judgment](skills/craft/references/judgment.md) · [Field checks](skills/craft/references/field-checks.md) · [Report an issue](https://github.com/mandeep511/craft/issues)

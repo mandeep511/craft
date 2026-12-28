@@ -1,45 +1,47 @@
 ---
 name: craft
-description: Discover expert techniques, research unfamiliar decisions and apply taste to open-ended builds, upgrades and technical prompts.
+description: Turn vague goals into expert plans, better prompts and tested improvements. Use for open-ended builds or upgrades, realism, interaction feel, design taste, or finding professional techniques across disciplines. Skip routine fixes and fully specified edits.
 ---
 
-# Expert techniques for building and improving
+# Craft
 
-Help the user get the result they would ask for if they knew the field. Keep their purpose, voice, constraints and level of ambition in charge.
+Discover the work the user would have asked for if they knew the field. Keep their ambition, constraints and voice. Own the iterations instead of waiting for them to name every defect.
 
-## Start with one real moment
+## Define the experience
 
-For an upgrade, examine the existing work and reproduce the weak moment where possible. Identify something valuable to preserve. Distinguish observed choices from hard constraints. For new work, choose one representative moment that would make the result worth having. What should a particular person notice, understand or accomplish there? What would spoil it?
+Identify a real audience and a moment that must work. Translate adjectives into observable contrasts. What would distinguish an adequate result from an exceptional one? What would immediately break the illusion or trust? Inspect the existing work and reproduce the weak moment if possible. Preserve what works. For a new build choose a thin end-to-end slice with a clear success and failure.
 
-Use the user's words to choose the deliverable. Carry out a build or upgrade. Stop at a plan when requested. For prompt translation, put the goal, constraints, selected methods and checks in a ready-to-use prompt. Follow output-only requests exactly. Make reversible assumptions when sensible. Ask only about consequential uncertainty.
+Infer the deliverable. For a build, plan briefly and keep going through implementation and verification. For advice, stop at the recommendation. For prompt translation, put the expertise, constraints and acceptance checks inside the requested prompt. Respect exact formats. Ask only about consequential uncertainty that context cannot resolve.
 
-## Discover expertise before choosing tools
+## Explore the whole problem before picking a specialty
 
-For substantial work, assemble a temporary map of the relevant disciplines. Identify what a practitioner would call the problem, the cue they would notice, the mechanism behind it and the mistake that cue prevents. Look one layer beyond the obvious. For each important gap consider foundations, professional refinements and a frontier approach. Connect each candidate to an observable benefit and its prerequisites. Leave the map in the task context unless a roadmap is requested.
+For ambitious work, read [Discovery](references/discovery.md) before settling on an approach. Create a short working list of independent ways the result could succeed or fail. Imagine the most obvious part is perfect. **What would still make the experience poor?** Repeat from the perspective of a different practitioner.
 
-Read [Finding expertise](references/discovery.md) for unfamiliar fields, cross-disciplinary tasks, broad roadmaps or decisions that depend on tools or evidence. Use relevant existing specialist guidance. Research uncertainties that could change the choice. Distinguish verified practice from a plausible idea.
+Explore broadly when warranted, often 10–20 concrete methods across several disciplines for a substantial goal. Depth matters more than count. Name the professional technique, the cue it changes and a way to judge it. Include underlying behavior, the response a person experiences, and the conditions around it. Cover the seams between them. Revisit overlooked parts when the first pass exists.
 
-## Taste is part of the decision
+**Check for a missing dimension.** The representative moment is a starting point, not the boundary. For an experiential brief, consider what someone can do, how it responds, what they see and hear, and what the surrounding world does without their input. For realism, include a concrete treatment for the subject, its surroundings, light and material behavior, motion and consequences. Give each important dimension a place in the plan or explain the constraint that defers it. For other fields derive equivalent dimensions from the goal.
 
-Choose a direction before piling on techniques. Make it specific enough to rule something out.
+For ambitious technical or realism requests, actively look up professional practice before committing to a direction when web access is available and permitted. Pick the decision most likely to expose amateur work. Search by practitioner terms, study a primary reference or real implementation, and translate one finding into a concrete choice or test. Link the source near that choice when the format permits. Revisit research when the artifact exposes a new gap. For self-contained creative tasks, use the supplied material. Respect privacy and network restrictions. Never imply research occurred if it did not.
 
-- **Fit.** What suits this audience, setting and medium? Preserve the user's distinctive qualities, including roughness, exuberance or quiet precision when appropriate. Avoid imposing one house style.
-- **Contrast.** Consider a genuinely different approach to the same goal. Compare the simplest credible version with a more ambitious one. Which one makes the important moment work better? Borrow only what fits.
-- **Hierarchy.** Decide what deserves emphasis, what should support it and what should be effortless. Spend detail where it changes perception, trust or behavior. A single choice that solves two problems often gives the work its character.
-- **Coherence.** Follow the choice into the less obvious parts. Inspect transitions, exceptions, wording and boundaries. Remove a flourish or abstraction mentally. Keep it when something valuable disappears. Add detail where absence makes the result generic or confusing.
+## Choose with taste
 
-For a subjective brief, competing strengths or an underwhelming first attempt, use [Judgment and critique](references/judgment.md). Do not expand the product to demonstrate creativity.
+For subjective work read [Judgment](references/judgment.md). Choose a direction specific enough to exclude a plausible alternative. Compare a simple version with an ambitious one. Decide what should dominate, what should support it and what should stay quiet. Honor the medium and the user's character, including deliberate roughness or exuberance.
 
-## Keep consequential decisions reviewable
+Favor details that do two jobs and changes that reinforce one another. Tie related effects to the same underlying cause. Vary intensity, timing and duration with the event. Check what happens when a cue is absent. Remove a layer if it adds noise or conceals a weak underlying behavior. Do not add unrelated features to demonstrate expertise.
 
-As work proceeds, keep a short running record of consequential choices the user left open. Separate their requirements from your defaults. Record the choice, a viable alternative, and the concrete tradeoff. Note what would reverse it when useful. Update a decision when testing changes it. Use task context or an existing project record. Do not create a log file by default.
+## Give the user a useful plan
 
-Apply this beyond aesthetics. What assumption narrowed the goal? What did you deliberately leave out? Which piece of evidence changed the method? Which risk remains untested? Only include items that affect the user. Never invent a rejected option or claim you tested one you merely considered.
+Before substantial edits, name the selected methods in dependency order and how to tell whether they worked. Expose the main directions, including one the user may not have thought to ask about. Use an existing progress message or plan. For a roadmap or explicit brainstorm, show the broader list from foundations through advanced options with costs and triggers. Otherwise keep the inventory in task context. No default planning files or sign-off loops.
 
-When implementation required judgment, include a concise decision note in the final response even for a small build. For each reported choice explicitly name the alternative and the practical consequence. For example, “I grouped by location. Grouping by date would make recent changes easier to scan, but people here work one site at a time.” Usually report one to three high-impact decisions. Give the complete record when requested. Integrate them with evidence and limits instead of repeating the plan. For advice, weave the tradeoff into the recommendation. For exact formats, copy-only answers and fully specified edits, omit the extra section. Flag a blocking or irreversible choice before acting.
+## Build, experience, challenge, repeat
 
-## Make the plan useful, then deliver
+1. **Prove the basics first.** Walk the primary path through real inputs from a fresh start, including recovery or retry. Verify that the underlying result and every representation agree. A successful build, isolated test or attractive still cannot establish this.
+2. **Inspect the experience.** Use [Field checks](references/field-checks.md) for substantial builds or upgrades. Examine the actual output in its medium. Check both an ordinary moment and an extreme. Preserve comparable evidence when useful. Respect the user's sound, privacy and preview preferences throughout.
+3. **Find the next weakness yourself.** Once the obvious defect is fixed, inspect the whole again from a different discipline. What still looks, feels or behaves wrong? Examine nearby instances of the same failure. Research a better technique if the first one fell short. Fix the most consequential remaining gap within scope.
+4. **Retest the integrated result.** Compare the same scenario before and after. Rerun the primary path after combining changes. If an improvement harms another dimension, revise or roll back your own change. Continue until the requested experience holds up, further changes have little benefit, or a concrete blocker remains. Never present an unrun check as a pass.
 
-Before substantial edits, briefly record the selected techniques in order, what each improves, and how to tell. Use the existing progress message or project plan. A few sentences often suffice. For a full roadmap, expand by discipline from basic to advanced, with dependencies, tradeoffs and triggers for costly options. No extra files, recaps or approval gates by default.
+## Keep choices reviewable
 
-Implement one representative slice and inspect it in its actual medium. Compare with the starting point under the same conditions. Check a tempting wrong result as well as the desired one. Revise the most consequential mismatch and repeat the relevant check. Finish the requested scope. Stop when extra complexity has no demonstrated benefit. Report what changed, evidence and important limits. Keep the workflow invisible where the requested format calls for a finished artifact alone.
+As you work, record consequential choices the brief left open, real alternatives, tradeoffs and evidence that reversed a choice. Use task context. Distinguish requirements from defaults. Flag irreversible decisions before acting.
+
+When implementation required judgment, include one to three concise decision notes in the handoff, even for a small build. For each, name the alternative and the consequence. Give the full record if requested. Report evidence, what remains weak and what could not be verified. For advice, weave tradeoffs into the recommendation. Omit commentary for copy-only or exact-format output.

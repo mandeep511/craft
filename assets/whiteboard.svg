@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 414" role="img" aria-labelledby="title desc">
+  <title id="title">Craft — one prompt, several disciplines</title>
+  <desc id="desc">A sketch shared by two cursors connects a simple whiteboard request to pen response, presence, and recovery after a dropped connection.</desc>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.3" fill="#435051"/></pattern>
+    <g id="pointer"><path d="M0 0L9 35L17 21L33 18Z" stroke="#142121" stroke-width="3" stroke-linejoin="round"/></g>
+  </defs>
+  <rect width="1200" height="414" rx="19" fill="#122223"/>
+  <rect width="592" height="414" rx="19" fill="url(#dots)"/>
+  <path d="M592 0V414" stroke="#395252"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="46" y="62" fill="#d2fe75" font-size="18" font-weight="bold" letter-spacing="4">CRAFT  /  FIELD NOTE 01</text>
+    <g fill="#f6f4e9" font-size="37" font-weight="bold" letter-spacing="-.9"><text x="44" y="120">“Make sketching online</text><text x="44" y="164">feel like sharing a table.”</text></g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M64 319Q130 216 179 244C234 272 108 371 162 351C229 323 244 206 305 222C375 238 234 362 291 346Q331 338 375 285" stroke="#d2fe75" stroke-width="8"/>
+      <path d="M357 326C417 336 457 263 466 225L437 246M466 225L484 267" stroke="#ff916f" stroke-width="6"/>
+    </g>
+    <use href="#pointer" x="376" y="284" fill="#d2fe75"/>
+    <use href="#pointer" x="472" y="200" fill="#ff916f"/>
+    <g font-size="19" font-weight="bold"><text x="398" y="331" fill="#d2fe75">You</text><text x="499" y="244" fill="#ff916f">Jo</text></g>
+    <g font-family="monospace" font-size="20" fill="#d2fe75"><text x="636" y="80">01</text><text x="636" y="207">02</text><text x="636" y="334">03</text></g>
+    <g font-size="29" fill="#f6f4e9" font-weight="bold"><text x="692" y="81">Feel the pen</text><text x="692" y="208">See your partner</text><text x="692" y="335">Keep every stroke</text></g>
+    <g font-size="22" fill="#c4d3ce"><text x="692" y="119">Draw locally before the network replies.</text><text x="692" y="246">Fade pointers when a gesture ends.</text><text x="692" y="373">Replay missing edits once on reconnect.</text></g>
+    <path stroke="#395252" d="M636 153H1156M636 280H1156"/>
+  </g>
+</svg>
